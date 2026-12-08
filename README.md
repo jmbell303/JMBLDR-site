@@ -36,7 +36,7 @@ Static site. No build step. Netlify serves this folder as-is. Forms go through F
 
 ### 5. Google
 - [ ] Google Search Console → add jmbldr.com → verify (DNS TXT record).
-- [ ] Submit the sitemap: `https://jmbldr.com/sitemap.xml`.
+- [ ] Submit the sitemap: `https://www.jmbldr.com/sitemap.xml`.
 - [ ] Test structured data at https://search.google.com/test/rich-results (homepage and About page).
 - [ ] Create the Google Business Profile, then ask Claude to add its link to the site's structured data.
 

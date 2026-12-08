@@ -1,5 +1,8 @@
 # Changelog — jmbldr.com
 
+## v1.3.3 — 2026-12-08
+- Primary address is now **www.jmbldr.com** (Netlify's recommendation when DNS stays at GoDaddy). Canonical links, sitemap and structured data updated. Netlify forwards jmbldr.com to www automatically.
+
 ## v1.3.2 — 2026-12-08
 - About page headline: "We build rentals like we'll be the ones maintaining them."
 
