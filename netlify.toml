@@ -1,0 +1,30 @@
+# Netlify settings for jmbldr.com
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/about"
+  to = "/about/julion-bell/"
+  status = 301
+
+[[redirects]]
+  from = "/about/"
+  to = "/about/julion-bell/"
+  status = 301
+
+[[redirects]]
+  from = "/public"
+  to = "/public-partners/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

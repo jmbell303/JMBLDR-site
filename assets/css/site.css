@@ -1,0 +1,75 @@
+/* J.M. Bell Construction - site styles. Page layout lives inline in each page;
+   this file holds base rules, the mobile menu and phone/tablet overrides. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#F7F4EF;font-family:Poppins,system-ui,sans-serif;color:#412309}
+img{max-width:100%}
+a{color:#412309}a:hover{color:#9C5D28}
+input,select,textarea,button{font:inherit}
+input:focus,select:focus,textarea:focus,a:focus-visible,button:focus-visible{outline:3px solid #E0A066;outline-offset:2px}
+.hero-photo{background-color:#412309;isolation:isolate}
+.hero-photo::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,rgba(46,24,6,.94) 0%,rgba(65,35,9,.86) 55%,rgba(65,35,9,.7) 100%),url(/assets/img/rental-construction-orlando-exterior.jpg);background-size:cover;background-position:center;transform-origin:60% 50%}
+.jmb-pattern{background-color:#412309;background-image:url(/assets/brand/jm-bell-pattern.svg);background-size:56px 56px;background-repeat:repeat}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#412309;color:#fff;padding:10px 14px;z-index:100}
+.skip-link:focus{left:8px;color:#fff}
+.hp{position:absolute;left:-9999px}
+.site-header{position:sticky;top:0;z-index:50}
+.menu-toggle{display:none;background:none;border:1px solid #CDBBA8;color:#412309;border-radius:4px;padding:10px 14px;font-weight:600;cursor:pointer}
+
+/* ---------- motion ---------- */
+[id]{scroll-margin-top:88px}
+.site-header{transition:box-shadow .3s ease}
+.site-header.scrolled{box-shadow:0 6px 24px rgba(46,24,6,.10)}
+a,button{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease,filter .2s ease}
+a[style*="background: #9C5D28"],a[style*="background: #412309"],button[type=submit]{will-change:transform}
+a[style*="background: #9C5D28"]:hover,a[style*="background: #412309"]:hover,button[type=submit]:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(46,24,6,.22);filter:brightness(1.07);color:#fff}
+a[style*="border: 1px solid #CDBBA8"]:hover{background:rgba(255,255,255,.10)!important;transform:translateY(-2px)}
+main [style*="flex-wrap: wrap"] > [style*="border: 1px solid #E4DACD"][style*="border-radius: 6px"]{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+main [style*="flex-wrap: wrap"] > [style*="border: 1px solid #E4DACD"][style*="border-radius: 6px"]:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(46,24,6,.10);border-color:#CDBBA8!important}
+.zoom{overflow:hidden;border-radius:6px}
+.zoom img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.04)}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+input:focus,select:focus,textarea:focus{border-color:#9C5D28!important;box-shadow:0 0 0 3px rgba(156,93,40,.18);outline:none}
+
+@media (prefers-reduced-motion: no-preference){
+  .js .hero-photo::before{animation:heroZoom 18s cubic-bezier(.2,.6,.2,1) both}
+  .js .hero-photo > div > *:nth-child(2){animation:rise 1s cubic-bezier(.2,.7,.2,1) .35s both}
+  .js .hero-photo > div > div:first-child > *{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .js .hero-photo > div > div:first-child > *:nth-child(2){animation-delay:.08s}
+  .js .hero-photo > div > div:first-child > *:nth-child(3){animation-delay:.16s}
+  .js .hero-photo > div > div:first-child > *:nth-child(4){animation-delay:.24s}
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .reveal-line{position:relative;border-top-color:#E4DACD!important}
+  .js .reveal-line::after{content:"";position:absolute;left:0;top:-3px;height:3px;width:100%;background:#AF692D;transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0ms) + 150ms)}
+  .js .reveal-line.in::after{transform:scaleX(1)}
+}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* tablet and phone */
+@media (max-width: 960px){
+  .menu-toggle{display:inline-block}
+  .site-header > div{flex-wrap:wrap!important}
+  .main-nav{display:none!important;flex-basis:100%;flex-direction:column;align-items:stretch!important;gap:0!important;padding:8px 0 4px}
+  .main-nav.open{display:flex!important}
+  .main-nav a{padding:14px 4px;border-top:1px solid #EDE5DA}
+  .main-nav a:last-child{margin-top:10px;text-align:center;border-top:0}
+}
+@media (max-width: 720px){
+  h1{font-size:36px!important;line-height:1.15!important}
+  h2{font-size:28px!important;line-height:1.2!important}
+  h3{font-size:20px!important}
+  section [style*="max-width: 1200px"],section[style*="max-width: 1200px"],footer > div,header > div{padding-left:20px!important;padding-right:20px!important}
+  [style*="padding: 104px"],[style*="padding: 96px"],[style*="padding: 88px"]{padding-top:56px!important;padding-bottom:56px!important}
+  [style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+  img[style*="object-fit"][style*="height: 5"],img[style*="object-fit"][style*="height: 4"]{height:280px!important}
+  img[style*="object-fit"][style*="height: 3"]{height:240px!important}
+  form{padding:20px!important}
+  blockquote[style*="padding: 40px"]{padding:28px 24px!important}
+  blockquote p[style*="font-size: 28px"]{font-size:21px!important}
+  .site-header img{height:40px!important}
+  figure > div[style*="display: flex; gap: 8px"]{flex-direction:column}
+  figure > div[style*="display: flex; gap: 8px"] img{height:240px!important;border-radius:6px!important}
+}

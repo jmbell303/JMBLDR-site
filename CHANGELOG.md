@@ -1,0 +1,53 @@
+# Changelog — jmbldr.com
+
+## v1.1.2 — 2026-12-08
+- Google Analytics 4 (G-654HWKX890) on every page.
+- Lead tracking: each form submission records a `generate_lead` event with the form name (feasibility-review or public-partner-inquiry).
+- Phone and email taps record `phone_click` and `email_click`.
+
+## v1.1.1 — 2026-12-08 (ready to launch)
+- Connected both forms to Formspree: feasibility review (mjyrklpy) and public partner inquiry (xdezkbpg).
+- Capability statement created (letter PDF, sent separately) to answer the "Request our capability statement" buttons on the public partners page.
+
+## v1.1.0 — 2026-12-08
+**Motion (tasteful, never blocks reading)**
+- Hero: background photo settles with a slow zoom; headline, buttons and the review card rise in on load.
+- Sections, photos and cards fade up as you scroll, with siblings arriving in sequence.
+- "How it works": the copper line above each step draws across as it appears.
+- Hover: buttons lift, cards rise with a soft shadow, photos zoom slightly.
+- Header gains a soft shadow once you scroll; anchor links stop below the sticky header.
+- Form fields glow copper when selected.
+- Visitors who set "reduce motion" on their device see no animation; with JavaScript off, everything shows normally.
+
+**Review fixes**
+- Apopka completion date now "March 2026" everywhere (homepage said April, partners page said Spring; homeowners moved in March).
+- Founder and field-lesson quotes now use curly quotes like the rest of the site.
+- New full footer on every page: page links, address, phone, email, LinkedIn and Facebook, counties served. Helps visitors and local search.
+
+## v1.0.1 — 2026-12-08
+- Forms now use **Formspree** instead of Netlify Forms (same setup as before).
+- Forms send in the background and open /thank-you/. If sending fails, an error message gives the email and phone number.
+- Each email arrives with its own subject line: "New feasibility review request" or "New public partner inquiry".
+- Spam protection switched to Formspree's `_gotcha` field.
+
+## v1.0.0 — 2026-12-08 (first build)
+First production build, made from the approved design.
+
+**Pages**
+- Homepage: build-to-rent positioning, free feasibility review offer, who we work with, what we build, in-the-field photos, student housing and Apopka case studies, process, founder strip, contact form.
+- Public & nonprofit partners: program delivery, Apopka CDBG case study with before/after and four build-stage photos, consultant testimonial, inquiry form.
+- About Julion Bell: story, 5 things I check, what I won't cut corners on, credentials, hand-off photo and off-the-clock bio.
+- Thank-you page and 404 page.
+
+**Function**
+- Phone layout: sticky header with a Menu button, resized headings and photos, before/after pairs stack.
+- Redirects: /about → /about/julion-bell/, /public → /public-partners/.
+
+**Search**
+- Page titles, descriptions, canonical URLs, social share images.
+- Structured data: GeneralContractor on every page, Person (Julion Bell) on the About page, linked to LinkedIn, Facebook and The Apopka Chief article.
+- sitemap.xml and robots.txt.
+- Photos renamed with descriptive file names, resized for web, location data removed.
+
+**Not yet included**
+- Google Business Profile link (add once the profile exists).
