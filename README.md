@@ -7,7 +7,7 @@ Static site. No build step. Netlify serves this folder as-is. Forms go through F
 |---|---|
 | / | index.html |
 | /public-partners/ | public-partners/index.html |
-| /about/julion-bell/ | about/julion-bell/index.html |
+| /about/ | about/index.html |
 | /thank-you/ | thank-you/index.html (shown after a form is sent, hidden from Google) |
 | 404 | 404.html |
 

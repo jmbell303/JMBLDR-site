@@ -1,5 +1,20 @@
 # Changelog — jmbldr.com
 
+## v1.3.2 — 2026-12-08
+- About page headline: "We build rentals like we'll be the ones maintaining them."
+
+## v1.3.1 — 2026-12-08
+- About page wording: finishes are about placement, not avoidance. "Spend where renters pay" now reads "Finishes placed where renters see and feel them most, so every dollar raises what the unit can rent for." Check #02 updated to match, and the first principle is now "Durability where it counts."
+- Footer link "About Julion" renamed "About us".
+
+## v1.3.0 — 2026-12-08
+**About page leads with the company, then the founder**
+- New top section with the mission with the mission in a white card (same layout as the other pages).
+- New "Our vision" section with four principles: durability where it counts, spend where renters pay, numbers in the open, owner on every job.
+- "Meet the founder" (headshot and quote) now follows, then "Why I build" unchanged, then the rest of the page as before.
+- Page address is now **/about/**. The old /about/julion-bell/ redirects there automatically.
+- **Files removed:** the `about/julion-bell/` folder. If it's already on GitHub, delete that folder there (the redirect covers old links either way).
+
 ## v1.2.0 — 2026-12-08
 **One site, not three**
 - Same header menu on every page: How it works · What we build · Projects · Public partners · About · Free feasibility review. The page you're on is underlined.

@@ -3,13 +3,8 @@
   publish = "."
 
 [[redirects]]
-  from = "/about"
-  to = "/about/julion-bell/"
-  status = 301
-
-[[redirects]]
-  from = "/about/"
-  to = "/about/julion-bell/"
+  from = "/about/julion-bell/*"
+  to = "/about/"
   status = 301
 
 [[redirects]]

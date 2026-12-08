@@ -9,6 +9,7 @@ input,select,textarea,button{font:inherit}
 input:focus,select:focus,textarea:focus,a:focus-visible,button:focus-visible{outline:3px solid #E0A066;outline-offset:2px}
 .hero-photo{background-color:#412309;isolation:isolate}
 .hero-photo::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,rgba(46,24,6,.94) 0%,rgba(65,35,9,.86) 55%,rgba(65,35,9,.7) 100%),url(/assets/img/rental-construction-orlando-exterior.jpg);background-size:cover;background-position:center;transform-origin:60% 50%}
+.hero-about::before{background-image:linear-gradient(90deg,rgba(46,24,6,.94) 0%,rgba(65,35,9,.86) 55%,rgba(65,35,9,.7) 100%),url(/assets/img/student-housing-kitchen-after.jpg);background-position:center}
 .hero-public::before{background-image:linear-gradient(90deg,rgba(46,24,6,.94) 0%,rgba(65,35,9,.86) 55%,rgba(65,35,9,.7) 100%),url(/assets/img/apopka-cdbg-home-after.jpg);background-position:center 40%}
 .jmb-pattern{background-color:#412309;background-image:url(/assets/brand/jm-bell-pattern.svg);background-size:56px 56px;background-repeat:repeat}
 .skip-link{position:absolute;left:-9999px;top:8px;background:#412309;color:#fff;padding:10px 14px;z-index:100}
