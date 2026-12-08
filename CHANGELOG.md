@@ -1,5 +1,11 @@
 # Changelog — jmbldr.com
 
+## v1.2.0 — 2026-12-08
+**One site, not three**
+- Same header menu on every page: How it works · What we build · Projects · Public partners · About · Free feasibility review. The page you're on is underlined.
+- Public partners hero rebuilt to match the homepage: full-width photo (the finished Apopka home) under a brown overlay, headline on the left, white "Capability Statement" card on the right.
+- Removed the large logo watermark and the boxed construction photo from the old Public partners hero.
+
 ## v1.1.2 — 2026-12-08
 - Google Analytics 4 (G-654HWKX890) on every page.
 - Lead tracking: each form submission records a `generate_lead` event with the form name (feasibility-review or public-partner-inquiry).
