@@ -16,6 +16,8 @@ document.querySelectorAll('main figure img[style*="object-fit"]').forEach(functi
   if(p.tagName==='FIGURE'){var w=document.createElement('div');w.className='zoom';w.style.borderRadius=getComputedStyle(img).borderRadius;p.insertBefore(w,img);w.appendChild(img);}
   else{p.classList.add('zoom');p.style.borderRadius=getComputedStyle(img).borderRadius;}
 });
+// Line drawings: normalize every shape's length so they can draw themselves
+document.querySelectorAll('#build svg g > *').forEach(function(el){el.setAttribute('pathLength','1');});
 // Scroll reveal: headings, photos, cards and steps fade up as they enter, siblings in sequence
 (function(){
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;

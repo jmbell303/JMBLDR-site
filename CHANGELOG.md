@@ -1,5 +1,13 @@
 # Changelog — jmbldr.com
 
+## v1.4.4 — 2026-12-09
+- Homepage "What we build" cards: illustration area about 25% shorter and drawings slightly smaller, so the five cards feel lighter.
+- The house drawings now draw themselves in as you scroll to them, and redraw in copper with a small lift when you hover a card (the card still rises with a soft shadow).
+
+## v1.4.3 — 2026-12-09
+- About page, check #02: added "or overspent in one area."
+- About page, check #03 rewritten for clarity: rent isn't the only income; an accessory unit, rent-by-the-room layout or paid storage is cheap to plan and expensive to add later.
+
 ## v1.4.2 — 2026-12-09
 - About page, "The best part of the job": the line is now a quote, signed with a small headshot, "Julion Bell, Founder, J.M. Bell Construction," so it reads as you speaking.
 
