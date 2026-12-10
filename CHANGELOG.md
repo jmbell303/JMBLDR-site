@@ -1,5 +1,27 @@
 # Changelog — jmbldr.com
 
+## v1.4.2 — 2026-12-09
+- About page, "The best part of the job": the line is now a quote, signed with a small headshot, "Julion Bell, Founder, J.M. Bell Construction," so it reads as you speaking.
+
+## v1.4.1 — 2026-12-09
+- Homepage "What we build": added **Single-family rentals** as the first card, with its own house drawing. The five cards now sit three on top, two below.
+
+## v1.4.0 — 2026-12-09
+**Photos**
+- Homepage Apopka "After" is now the professional photo of the finished home, with the lawn toned down to look natural (`apopka-home-finished.jpg`).
+- The ribbon-cutting family photo is enhanced and its patchy lawn greened up; it replaces the old version on the Public partners page (same file name) and moves to "The best part of the job" on the About page.
+- Kitchen selfie removed from the About page.
+- **File removed:** `assets/img/julion-bell-homeowners-apopka.jpg`. If it's on GitHub, you can delete it (nothing links to it anymore).
+
+**About page: "Why I build" redesigned**
+- Same words, now a 4-step story timeline: Where it started → What the rentals taught me → The problem (brown callout) → Why J.M. Bell Construction exists.
+- Heading column stays in view while you read (desktop), with three quick facts: 2016 first remodel, 1,000s of maintenance requests, 100s of turnovers.
+- Each step fades in with its timeline dot as you scroll.
+
+## v1.3.4 — 2026-12-09
+- Redirects from the old site's addresses so Google (and old links) land on the new pages: /about-us → /about/, /contact-us and /contact → contact form, /services and /our-services → What we build, /projects, /portfolio and /gallery → Projects.
+- **Only file changed:** `netlify.toml`.
+
 ## v1.3.3 — 2026-12-08
 - Primary address is now **www.jmbldr.com** (Netlify's recommendation when DNS stays at GoDaddy). Canonical links, sitemap and structured data updated. Netlify forwards jmbldr.com to www automatically.
 

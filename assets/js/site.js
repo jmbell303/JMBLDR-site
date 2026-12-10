@@ -23,6 +23,7 @@ document.querySelectorAll('main figure img[style*="object-fit"]').forEach(functi
   var add=function(el){for(var a=el.parentElement;a;a=a.parentElement){if(picked.has(a))return;}picked.add(el);};
   document.querySelectorAll('main section:not(.hero-photo) [style*="flex-wrap: wrap"] > *').forEach(function(el){if(!el.closest('.hero-photo')&&!el.closest('form'))add(el);});
   document.querySelectorAll('main section:not(.hero-photo) h2, main section:not(.hero-photo) figure, main section:not(.hero-photo) blockquote, main section:not(.hero-photo) form').forEach(add);
+  document.querySelectorAll('.tl-item').forEach(function(el){for(var a=el.parentElement;a;a=a.parentElement){picked.delete(a);}picked.add(el);});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
   picked.forEach(function(el){
     if(el.closest('.hero-photo'))return;

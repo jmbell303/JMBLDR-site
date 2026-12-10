@@ -12,6 +12,52 @@
   to = "/public-partners/"
   status = 301
 
+# Old jmbldr.com addresses (previous site) -> matching new pages
+[[redirects]]
+  from = "/about-us"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/about-us/*"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/services"
+  to = "/#build"
+  status = 301
+
+[[redirects]]
+  from = "/our-services"
+  to = "/#build"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/#project"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio"
+  to = "/#project"
+  status = 301
+
+[[redirects]]
+  from = "/gallery"
+  to = "/#project"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
