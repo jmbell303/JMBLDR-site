@@ -1,5 +1,12 @@
 # Changelog — jmbldr.com
 
+## v1.4.7 — 2026-12-12
+- About page, "Why I build": names and links the other companies. "my home building company, Jay Martice Homes" links to marticehomes.com; "a property management business, Parkside Management Group" links to parksideorlando.com. Both open in a new tab.
+- Fact box under the heading now reads "2016 · Remodeling and building since."
+
+## v1.4.6 — 2026-12-10
+- Fixed: on phones, the small round headshot in the About page signature was being stretched into a tall oval by the mobile photo-sizing rule. Round photos are now excluded from that rule.
+
 ## v1.4.4 — 2026-12-09
 - Homepage "What we build" cards: illustration area about 25% shorter and drawings slightly smaller, so the five cards feel lighter.
 - The house drawings now draw themselves in as you scroll to them, and redraw in copper with a small lift when you hover a card (the card still rises with a soft shadow).

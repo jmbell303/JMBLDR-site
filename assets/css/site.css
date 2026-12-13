@@ -82,8 +82,8 @@ main [style*="flex-wrap: wrap"] > [style*="border: 1px solid #E4DACD"]:hover svg
   section [style*="max-width: 1200px"],section[style*="max-width: 1200px"],footer > div,header > div{padding-left:20px!important;padding-right:20px!important}
   [style*="padding: 104px"],[style*="padding: 96px"],[style*="padding: 88px"]{padding-top:56px!important;padding-bottom:56px!important}
   [style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
-  img[style*="object-fit"][style*="height: 5"],img[style*="object-fit"][style*="height: 4"]{height:280px!important}
-  img[style*="object-fit"][style*="height: 3"]{height:240px!important}
+  img[style*="object-fit"][style*="height: 5"]:not([style*="border-radius: 50%"]),img[style*="object-fit"][style*="height: 4"]:not([style*="border-radius: 50%"]){height:280px!important}
+  img[style*="object-fit"][style*="height: 3"]:not([style*="border-radius: 50%"]){height:240px!important}
   form{padding:20px!important}
   blockquote[style*="padding: 40px"]{padding:28px 24px!important}
   blockquote p[style*="font-size: 28px"]{font-size:21px!important}
